@@ -5,7 +5,7 @@
 </p>
 
 - 🔭 Currently building **[DSGraph](https://dsgraph.dev)** - an open-source knowledge-graph tool for understanding a dataset before you model it
-- 💼 6+ years across BI, analytics and financial modelling in pharma, mining, healthcare and financial services - 28% and 22% cost reductions, up to 25% sales uplift, feasibility study behind a USD 250M+ investment
+- 💼 6+ years across data, ML, analytics, BI and financial modelling in pharma, mining, healthcare and financial services - 28% and 22% cost reductions, up to 25% sales uplift, feasibility study behind a USD 250M+ investment
 - 🎓 MSc AI & Data Science @ Hochschule Furtwangen (in progress) - MSc Financial Engineering @ University of Rennes
 - 🧠 Every model benchmarked against an explicit baseline; every system built to abstain rather than fabricate
 - 🌍 Portfolio: **[etienne-landryb.github.io](https://etienne-landryb.github.io)**
