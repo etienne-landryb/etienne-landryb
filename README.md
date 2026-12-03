@@ -1,15 +1,15 @@
-<h1 align="left">Hi, I'm Etienne 👋</h1>
+<h1 align="left">Hi, I'm Etienne </h1>
 
 <p align="left">
 <b>Data Scientist / AI &amp; ML Engineer</b> - trained first as a Financial Engineer, now building deployed AI systems: forecasting, optimisation, agentic workflows and knowledge graphs.
 </p>
 
-- 🔭 Currently building **[DSGraph](https://dsgraph.dev)** - an open-source knowledge-graph tool for understanding a dataset before you model it
-- 💼 6+ years across data, ML, analytics, BI and financial modelling in pharma, mining, healthcare and financial services - 28% and 22% cost reductions, up to 25% sales uplift, feasibility study behind a USD 250M+ investment
-- 🎓 MSc AI & Data Science @ Hochschule Furtwangen (in progress) - MSc Financial Engineering @ University of Rennes
-- 🧠 Every model benchmarked against an explicit baseline; every system built to abstain rather than fabricate
-- 🌍 Portfolio: **[etienne-landryb.github.io](https://etienne-landryb.github.io)**
-- 📫 etienne.landry.b@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/etienne-landry-b-463510263)
+- Currently building **[DSGraph](https://dsgraph.dev)** - an open-source knowledge-graph tool for understanding a dataset before you model it
+- 6+ years across data, ML, analytics, BI and financial modelling in pharma, mining, healthcare and financial services - 28% and 22% cost reductions, up to 25% sales uplift, feasibility study behind a USD 250M+ investment
+- MSc AI & Data Science @ Hochschule Furtwangen (in progress) - MSc Financial Engineering @ University of Rennes
+- Every model benchmarked against an explicit baseline; every system built to abstain rather than fabricate
+- Portfolio: **[etienne-landryb.github.io](https://etienne-landryb.github.io)**
+- etienne.landry.b@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/etienne-landry-b-463510263)
 
 ### Featured projects
 
